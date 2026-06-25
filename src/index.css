@@ -1,0 +1,11 @@
+@font-face {
+    font-family: Oswald;
+    src: url(../public/Oswald-Regular.ttf);
+}
+
+@theme{
+    --font-oswald: Oswald
+}
+
+@import "tailwindcss";
+
